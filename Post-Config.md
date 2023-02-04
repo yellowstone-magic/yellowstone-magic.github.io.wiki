@@ -35,7 +35,7 @@ can be multiple words or just one, does not have to be an existing category in o
 however, it would be best to see if your post would fit under one of the existing categories before adding another just for clarity.
 
 ### author*
-the name you wish to be credited by
+the name or names to be credited by on the post
 
 ### thumbnail
 the value must be the filename and filetype such as `ex-thumbnail.png` or `ex-thumbnail.webp`
