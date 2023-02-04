@@ -2,14 +2,15 @@ a brief explanation of the different config options for a post
 
 ## firstly, here is an example config:
 
----
+`---
+
 layout: post
 title:  Example Post
 date:  2023-02-01 00:00:00 +0000
 category: Example Post
 author: TestAuthor
 thumbnail: example-post.webp
----
+---`
 
 the config for a post is a series of `key: value` pairs between triple dashes, at the top of your post markdown file
 
