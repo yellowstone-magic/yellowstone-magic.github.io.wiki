@@ -46,7 +46,7 @@ try to give the thumbnail file a descriptive name, like an abbreviated post titl
 if you want a post-specific thumbnail for a single post, the thumbnail image should go in the folder `/assets/YYYY-MM-DD/` matching the posted date, along with any other images used in the body of the post.  if the folder does not exist yet, you can create it.
 
 
-if you want a thumbnail for a series of posts, distinct from the default thumbnail the post category - but shared among the series of posts, the thumbnail image should be placed in `/assets/theme/` so that it only needs to be uploaded once
+if you want a thumbnail for a series of posts, distinct from the default thumbnail the post category - but shared among the series of posts, the thumbnail image should be placed in `/assets/theme/` so that it only needs to be uploaded once.  a good example of this is `night-shift.webp` used for night shift report posts under the game reporting category.
 
 
 if the default category thumbnail will suffice, the thumbnail field may be omitted
