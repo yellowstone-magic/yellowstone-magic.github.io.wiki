@@ -38,7 +38,9 @@ however, it would be best to see if your post would fit under one of the existin
 the name or names to be credited by on the post
 
 ### thumbnail
-the value must be the filename and filetype such as `ex-thumbnail.png` or `ex-thumbnail.webp`
+the value must be the filename and filetype such as `ex-thumbnail.png` or `ex-thumbnail.webp`.
+
+the file folder where the thumbnail is located is not necessary.
 
 try to give the thumbnail file a descriptive name, like an abbreviated post title, or your custom category name, rather than something vague like 'thumbnail' or 'post-image'
 
