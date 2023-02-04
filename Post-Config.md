@@ -16,6 +16,7 @@ thumbnail: example-post.webp
 the config for a post is a series of `key: value` pairs between triple dashes, at the top of your post markdown file
 
 of all of these attributes, only `thumbnail` is optional
+the rest are all required, and marked with a (*) below for emphasis
 
 ## explanation of attributes:
 
