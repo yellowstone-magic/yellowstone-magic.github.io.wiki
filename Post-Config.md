@@ -18,13 +18,15 @@ the config for a post is a series of `key: value` pairs between triple dashes, a
 ## explanation of attributes:
 
 ### layout
-this should essentially always be 'post' as it tells the system what template to load your markdown content into
+this should essentially always be `post` as it tells the system what template to load your markdown content into
 
 ### title
 human readable title for your post, which will appear along with the other post meta, and as the link in the posts index
+does not have to be written `"within quotation marks"` as a string, but it is permitted to do so
 
 ### date
-a timestamp for when you would like the post to be considered published on, uses the format YYYY-MM-DD HH:MM:SS +TIMEZONE
+a timestamp for when you would like the post to be considered published on, uses the format `YYYY-MM-DD HH:MM:SS +OFFSET`
++OFFSET refers to the UTC offset of your timezone
 
 ### category
 can be multiple words or just one, does not have to be an existing category in order to work, you can just make one up on the spot if needed.
@@ -34,9 +36,9 @@ however, it would be best to see if your post would fit under one of the existin
 the name you wish to be credited by
 
 ### thumbnail
-the value must be the filename and filetype such as test-thumbnail.png or test-thumbnail.webp
+the value must be the filename and filetype such as `ex-thumbnail.png` or `ex-thumbnail.webp`
 
 the template will search within the assets folder matching the date stamp of your post when locating the thumbnail
-so for example, if your post was date stamped for February 1st, 2023, your thumbnail should be placed in the folder /assets/2023-02-01/
+so for example, if your post was date stamped for `February 1st, 2023`, your thumbnail should be placed in the folder `/assets/2023-02-01/`
 
 try to give the thumbnail a descriptive name, like an abbreviated post title, or your custom category name, rather than something vague like 'thumbnail' or 'post-image'
