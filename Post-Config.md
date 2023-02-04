@@ -1,6 +1,6 @@
 a brief explanation of the different config options for a post
 
-## firstly, here is an example config:
+## example post config:
 
 ```
 ---
@@ -15,7 +15,7 @@ thumbnail: example-post.webp
 
 the config for a post is a series of `key: value` pairs between triple dashes, at the top of your post markdown file
 
-## briefly in order:
+## explanation of attributes:
 
 ### layout
 this should essentially always be 'post' as it tells the system what template to load your markdown content into
