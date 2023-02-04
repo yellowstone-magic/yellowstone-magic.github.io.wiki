@@ -46,7 +46,7 @@ try to give the thumbnail file a descriptive name, like an abbreviated post titl
 if you want a post-specific thumbnail for a single post, the thumbnail image should go in the folder `/assets/YYYY-MM-DD/` matching the posted date, along with any other images used in the body of the post.  if the folder does not exist yet, you can create it.
 
 
-if you want a thumbnail for a series of posts that is different from the default thumbnail for the category the post is in, then the thumbnail image should be placed in `/assets/theme/` so that it only needs to be uploaded once
+if you want a thumbnail for a series of posts, distinct from the default thumbnail the post category, the thumbnail image should be placed in `/assets/theme/` so that it only needs to be uploaded once
 
 
 if the default category thumbnail will suffice, the thumbnail field may be omitted
