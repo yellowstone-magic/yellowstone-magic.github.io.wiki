@@ -38,7 +38,6 @@ the name you wish to be credited by
 ### thumbnail
 the value must be the filename and filetype such as `ex-thumbnail.png` or `ex-thumbnail.webp`
 
-the template will search within the assets folder matching the date stamp of your post when locating the thumbnail
-so for example, if your post was date stamped for `February 1st, 2023` - then that means your thumbnail should be placed into the folder `/assets/2023-02-01/`
+the template will search within the assets folder matching the date stamp of your post when locating the thumbnail.  so for example, if your post was date stamped for `February 1st, 2023` - then that means your thumbnail should be placed into the folder `/assets/2023-02-01/`
 
 try to give the thumbnail a descriptive name, like an abbreviated post title, or your custom category name, rather than something vague like 'thumbnail' or 'post-image'
